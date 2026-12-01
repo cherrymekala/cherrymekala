@@ -1,0 +1,25 @@
+# Hi, I'm Sharan Mekala
+
+**AI Engineer.** I build LLM agents that run in production: multi-agent pipelines, retrieval over real documents, voice, and the evals that keep them honest.
+
+[Portfolio](https://cherry-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/sharanchiranjeevulu-mekala-2b7486241/)
+
+## Featured work
+
+**[Kavach](https://github.com/cherrymekala/kavach)**: an AI agent that helps patients fight rejected health-insurance claims in India, Singapore and Malaysia.
+Multi-agent pipeline (Gemini, Google ADK) that decodes the rejection, cites the exact policy clause, regulation and past Ombudsman rulings (3,120 awards in Vertex AI Search), drops any argument it can't source, and drafts the appeal and official filing forms. Also does live hearing rehearsal over the Gemini Live API. FastAPI on Cloud Run, React PWA, Terraform.
+
+**[agentgauge](https://github.com/cherrymekala/agentgauge)**: regression tests and release gates for LLM agents.
+Trajectory checks, calibrated LLM judges, flakiness and cost/latency budgets, runnable in CI.
+
+**[computer-use-automation](https://github.com/cherrymekala/computer-use-automation)**: an LLM works out a task in a legacy app once, and that run is compiled into a typed, versioned artifact that replays deterministically with no model in the loop.
+
+**[careplus-clinic-bot](https://github.com/cherrymekala/careplus-clinic-bot)**: a multi-channel clinic booking assistant (LangGraph, Ollama, FastAPI, Streamlit).
+
+**From scratch:** [DDPM](https://github.com/cherrymekala/DDPM-from-scratch) · [Transformer](https://github.com/cherrymekala/Transformer-from-Scratch) · [LLaMA 3](https://github.com/cherrymekala/Build-LLAMA3) · [Hybrid search for RAG](https://github.com/cherrymekala/Hybrid-Search-for-RAG-retrieval)
+
+## Stack
+
+**LLMs & agents:** Gemini, Google ADK, LangGraph, Ollama, RAG, Vertex AI Search, evals
+**Backend:** Python, FastAPI, TypeScript, React
+**Cloud:** Google Cloud (Cloud Run, Firestore, Vertex AI), Terraform, Cloud Build, Firebase
