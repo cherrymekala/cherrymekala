@@ -14,6 +14,8 @@ Trajectory checks, calibrated LLM judges, flakiness and cost/latency budgets, ru
 
 **[computer-use-automation](https://github.com/cherrymekala/computer-use-automation)**: an LLM works out a task in a legacy app once, and that run is compiled into a typed, versioned artifact that replays deterministically with no model in the loop.
 
+**[ai-stock-analysis](https://github.com/cherrymekala/ai-stock-analysis)** and **[pdf-QA-system](https://github.com/cherrymekala/pdf-QA-system)**: grounded QA over SEC 10-K filings and enterprise documents, built without a framework so every stage can be ablated and measured. hit@1 0.667 → 0.875 and recall@1 0.708 → 0.917 across five configurations.
+
 **[careplus-clinic-bot](https://github.com/cherrymekala/careplus-clinic-bot)**: a multi-channel clinic booking assistant (LangGraph, Ollama, FastAPI, Streamlit).
 
 **From scratch:** [DDPM](https://github.com/cherrymekala/DDPM-from-scratch) · [Transformer](https://github.com/cherrymekala/Transformer-from-Scratch) · [LLaMA 3](https://github.com/cherrymekala/Build-LLAMA3) · [Hybrid search for RAG](https://github.com/cherrymekala/Hybrid-Search-for-RAG-retrieval)
