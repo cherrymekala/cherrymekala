@@ -18,7 +18,7 @@ Trajectory checks, calibrated LLM judges, flakiness and cost/latency budgets, ru
 
 **[careplus-clinic-bot](https://github.com/cherrymekala/careplus-clinic-bot)**: a multi-channel clinic booking assistant (LangGraph, Ollama, FastAPI, Streamlit).
 
-**From scratch:** [DDPM](https://github.com/cherrymekala/DDPM-from-scratch) · [Transformer](https://github.com/cherrymekala/Transformer-from-Scratch) · [LLaMA 3](https://github.com/cherrymekala/Build-LLAMA3) · [Hybrid search for RAG](https://github.com/cherrymekala/Hybrid-Search-for-RAG-retrieval)
+**Also:** [Llama 3 forward pass from scratch](https://github.com/cherrymekala/Build-LLAMA3) · [Hybrid search for RAG](https://github.com/cherrymekala/Hybrid-Search-for-RAG-retrieval)
 
 ## Stack
 
