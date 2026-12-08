@@ -14,7 +14,9 @@ Trajectory checks, calibrated LLM judges, flakiness and cost/latency budgets, ru
 
 **[computer-use-automation](https://github.com/cherrymekala/computer-use-automation)**: an LLM works out a task in a legacy app once, and that run is compiled into a typed, versioned artifact that replays deterministically with no model in the loop.
 
-**[ai-stock-analysis](https://github.com/cherrymekala/ai-stock-analysis)** and **[pdf-QA-system](https://github.com/cherrymekala/pdf-QA-system)**: grounded QA over SEC 10-K filings and enterprise documents, built without a framework so every stage can be ablated and measured. hit@1 0.667 → 0.875 and recall@1 0.708 → 0.917 across five configurations.
+**[ai-stock-analysis](https://github.com/cherrymekala/ai-stock-analysis)**: an investment agent for Indian mutual funds and stocks where deterministic code makes every decision and the LLM only explains it, checked by a critic. It covers CAS import, XIRR and FIFO tax lots, fund scorecards with a walk-forward backtest (which found no edge in large caps), and private alerts. Its RAG engine is built without a framework and measured: SEC 10-K QA hit@1 0.667 → 0.875, Indian factsheet QA hit@5 0.974 at entity purity 1.0.
+
+**[pdf-QA-system](https://github.com/cherrymekala/pdf-QA-system)**: grounded QA over enterprise documents, built without a framework so every stage can be ablated and measured. recall@1 0.708 → 0.917 across five configurations.
 
 **[careplus-clinic-bot](https://github.com/cherrymekala/careplus-clinic-bot)**: a multi-channel clinic booking assistant (LangGraph, Ollama, FastAPI, Streamlit).
 
